@@ -1,0 +1,6 @@
+[
+  { "file": "1-deals.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-deal.jpg", "path": "#/deal/lg-c4-oled-tv", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-deal-phone.jpg", "path": "#/deal/sony-wh1000xm5", "viewport": { "width": 390, "height": 844 } },
+  { "file": "4-tvs.jpg", "path": "#/category/TVs", "viewport": { "width": 1280, "height": 800 } }
+]
